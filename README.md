@@ -2,6 +2,10 @@
 
 Standalone local MCP server and CLI for selected creator workflows. Apache-2.0; original MIT notices and third-party notices are retained. This repository contains no desktop GUI, cloud service, model weights or account data.
 
+## Verified source checkpoint
+
+[Ubuntu package CI](https://github.com/OpenTechnology14/ContentCreator-MCP/actions/runs/47973745985) passed the standalone build, 55 Rust tests (including real SDK stdio initialization/tool calls and independent CLI persistence), and five source-release scanner tests. The initial code snapshot received independent source-disclosure/privacy/license/history approval. This is source publication, not binary/package-registry distribution or production/live-service acceptance. The OBS cancellation fixture gated to macOS was not executed by the Linux job.
+
 ## What is implemented
 
 The real MCP transport is local **stdio**, using the Rust MCP SDK. The executable is named `extend-headless` for compatibility. Its 14 tools are `features`, `selection`, `plan`, `readiness`, `profiles`, `workflows`, `workflow_inputs`, `obs_status`, `obs_scenes`, `recordings`, `create`, `jobs`, `job_status`, and `abandon_job`.
