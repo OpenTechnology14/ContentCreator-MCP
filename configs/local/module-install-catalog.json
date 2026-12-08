@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "modules": {
+    "creator-experience": {
+      "requirements": [],
+      "depends_on": [],
+      "remaining": "External prerequisite: creator-experience. Set it up separately using its official documentation; execution and installers are not bundled in this MCP.",
+      "compose_services": [],
+      "platform_evidence": {
+        "macos": "External dependency presence is not native acceptance; no installer is included.",
+        "windows": "External dependency presence is not native acceptance; no installer is included."
+      },
+      "tools": [
+        {
+          "label": "OBS application",
+          "commands": [
+            "obs64",
+            "obs"
+          ],
+          "macos_paths": [
+            "/Applications/OBS.app"
+          ],
+          "windows_paths": [
+            "%ProgramFiles%/obs-studio/bin/64bit/obs64.exe"
+          ]
+        }
+      ]
+    },
+    "soundboard": {
+      "requirements": [],
+      "depends_on": [],
+      "remaining": "External prerequisite: soundboard. Set it up separately using its official documentation; execution and installers are not bundled in this MCP.",
+      "compose_services": [],
+      "platform_evidence": {
+        "macos": "External dependency presence is not native acceptance; no installer is included.",
+        "windows": "External dependency presence is not native acceptance; no installer is included."
+      },
+      "tools": [
+        {
+          "label": "OBS application",
+          "commands": [
+            "obs64",
+            "obs"
+          ],
+          "macos_paths": [
+            "/Applications/OBS.app"
+          ],
+          "windows_paths": [
+            "%ProgramFiles%/obs-studio/bin/64bit/obs64.exe"
+          ]
+        }
+      ]
+    },
+    "realtime-ai": {
+      "requirements": [],
+      "depends_on": [],
+      "remaining": "External prerequisite: realtime-ai. Set it up separately using its official documentation; execution and installers are not bundled in this MCP.",
+      "compose_services": [],
+      "platform_evidence": {
+        "macos": "External dependency presence is not native acceptance; no installer is included.",
+        "windows": "External dependency presence is not native acceptance; no installer is included."
+      },
+      "tools": []
+    },
+    "automation-control": {
+      "requirements": [
+        "modules/automation-control/stream_director/requirements.txt",
+        "modules/automation-control/show_planner/requirements.txt",
+        "modules/automation-control/stream_autopilot/requirements.txt"
+      ],
+      "depends_on": [],
+      "remaining": "External prerequisite: automation-control. Set it up separately using its official documentation; execution and installers are not bundled in this MCP.",
+      "compose_services": [
+        "postgres",
+        "redis",
+        "minio",
+        "fastapi",
+        "n8n"
+      ],
+      "platform_evidence": {
+        "macos": "External dependency presence is not native acceptance; no installer is included.",
+        "windows": "External dependency presence is not native acceptance; no installer is included."
+      },
+      "tools": []
+    },
+    "storage-data": {
+      "requirements": [],
+      "depends_on": [],
+      "remaining": "External prerequisite: storage-data. Set it up separately using its official documentation; execution and installers are not bundled in this MCP.",
+      "compose_services": [
+        "postgres",
+        "redis",
+        "minio"
+      ],
+      "platform_evidence": {
+        "macos": "External dependency presence is not native acceptance; no installer is included.",
+        "windows": "External dependency presence is not native acceptance; no installer is included."
+      },
+      "tools": [
+        {
+          "label": "Docker command",
+          "commands": [
+            "docker"
+          ],
+          "macos_paths": [],
+          "windows_paths": []
+        }
+      ]
+    },
+    "sports-analytics": {
+      "requirements": [
+        "modules/sports-analytics/requirements.txt"
+      ],
+      "depends_on": [],
+      "remaining": "External prerequisite: sports-analytics. Set it up separately using its official documentation; execution and installers are not bundled in this MCP.",
+      "compose_services": [],
+      "platform_evidence": {
+        "macos": "External dependency presence is not native acceptance; no installer is included.",
+        "windows": "External dependency presence is not native acceptance; no installer is included."
+      },
+      "tools": []
+    },
+    "content-creation": {
+      "requirements": [
+        "modules/content-creation/stream_shorts/requirements.txt"
+      ],
+      "depends_on": [],
+      "remaining": "External prerequisite: content-creation. Set it up separately using its official documentation; execution and installers are not bundled in this MCP.",
+      "compose_services": [],
+      "platform_evidence": {
+        "macos": "External dependency presence is not native acceptance; no installer is included.",
+        "windows": "External dependency presence is not native acceptance; no installer is included."
+      },
+      "tools": [
+        {
+          "label": "Blender application",
+          "commands": [
+            "blender"
+          ],
+          "macos_paths": [
+            "/Applications/Blender.app"
+          ],
+          "windows_paths": []
+        }
+      ]
+    },
+    "image-editing": {
+      "requirements": [],
+      "depends_on": [],
+      "remaining": "External prerequisite: image-editing. Set it up separately using its official documentation; execution and installers are not bundled in this MCP.",
+      "compose_services": [],
+      "platform_evidence": {
+        "macos": "External dependency presence is not native acceptance; no installer is included.",
+        "windows": "External dependency presence is not native acceptance; no installer is included."
+      },
+      "tools": [
+        {
+          "label": "Krita application",
+          "commands": [
+            "krita"
+          ],
+          "macos_paths": [
+            "/Applications/krita.app"
+          ],
+          "windows_paths": [
+            "%ProgramFiles%/Krita (x64)/bin/krita.exe"
+          ]
+        }
+      ]
+    },
+    "nature-generation": {
+      "requirements": [],
+      "depends_on": [],
+      "remaining": "External prerequisite: nature-generation. Set it up separately using its official documentation; execution and installers are not bundled in this MCP.",
+      "compose_services": [],
+      "platform_evidence": {
+        "macos": "External dependency presence is not native acceptance; no installer is included.",
+        "windows": "External dependency presence is not native acceptance; no installer is included."
+      },
+      "tools": []
+    },
+    "cityscape-generation": {
+      "requirements": [],
+      "depends_on": [],
+      "remaining": "External prerequisite: cityscape-generation. Set it up separately using its official documentation; execution and installers are not bundled in this MCP.",
+      "compose_services": [],
+      "platform_evidence": {
+        "macos": "External dependency presence is not native acceptance; no installer is included.",
+        "windows": "External dependency presence is not native acceptance; no installer is included."
+      },
+      "tools": []
+    },
+    "marketing-crosswalk": {
+      "requirements": [
+        "modules/marketing-crosswalk/requirements.txt"
+      ],
+      "depends_on": [],
+      "remaining": "External prerequisite: marketing-crosswalk. Set it up separately using its official documentation; execution and installers are not bundled in this MCP.",
+      "compose_services": [],
+      "platform_evidence": {
+        "macos": "External dependency presence is not native acceptance; no installer is included.",
+        "windows": "External dependency presence is not native acceptance; no installer is included."
+      },
+      "tools": []
+    },
+    "backend-api": {
+      "requirements": [
+        "modules/backend-api/fastapi/requirements.txt"
+      ],
+      "depends_on": [
+        "storage-data"
+      ],
+      "remaining": "External prerequisite: backend-api. Set it up separately using its official documentation; execution and installers are not bundled in this MCP.",
+      "compose_services": [
+        "fastapi"
+      ],
+      "platform_evidence": {
+        "macos": "External dependency presence is not native acceptance; no installer is included.",
+        "windows": "External dependency presence is not native acceptance; no installer is included."
+      },
+      "tools": [
+        {
+          "label": "Docker command",
+          "commands": [
+            "docker"
+          ],
+          "macos_paths": [],
+          "windows_paths": []
+        }
+      ]
+    },
+    "broadcast-graphics": {
+      "requirements": [],
+      "depends_on": [
+        "backend-api"
+      ],
+      "remaining": "External prerequisite: broadcast-graphics. Set it up separately using its official documentation; execution and installers are not bundled in this MCP.",
+      "compose_services": [
+        "nodecg"
+      ],
+      "platform_evidence": {
+        "macos": "External dependency presence is not native acceptance; no installer is included.",
+        "windows": "External dependency presence is not native acceptance; no installer is included."
+      },
+      "tools": [
+        {
+          "label": "Docker command",
+          "commands": [
+            "docker"
+          ],
+          "macos_paths": [],
+          "windows_paths": []
+        }
+      ]
+    },
+    "observability": {
+      "requirements": [
+        "modules/observability/source-health-exporter/requirements.txt"
+      ],
+      "depends_on": [],
+      "remaining": "External prerequisite: observability. Set it up separately using its official documentation; execution and installers are not bundled in this MCP.",
+      "compose_services": [
+        "prometheus",
+        "source-health-exporter",
+        "loki",
+        "promtail",
+        "grafana"
+      ],
+      "platform_evidence": {
+        "macos": "External dependency presence is not native acceptance; no installer is included.",
+        "windows": "External dependency presence is not native acceptance; no installer is included."
+      },
+      "tools": [
+        {
+          "label": "Docker command",
+          "commands": [
+            "docker"
+          ],
+          "macos_paths": [],
+          "windows_paths": []
+        }
+      ]
+    },
+    "infrastructure": {
+      "requirements": [],
+      "depends_on": [],
+      "remaining": "External prerequisite: infrastructure. Set it up separately using its official documentation; execution and installers are not bundled in this MCP.",
+      "compose_services": [],
+      "platform_evidence": {
+        "macos": "External dependency presence is not native acceptance; no installer is included.",
+        "windows": "External dependency presence is not native acceptance; no installer is included."
+      },
+      "tools": [
+        {
+          "label": "Docker command",
+          "commands": [
+            "docker"
+          ],
+          "macos_paths": [],
+          "windows_paths": []
+        }
+      ]
+    },
+    "audio-production": {
+      "requirements": [
+        "modules/audio-production/tts/requirements.txt",
+        "modules/audio-production/stream_speech/requirements.txt"
+      ],
+      "depends_on": [],
+      "remaining": "External prerequisite: audio-production. Set it up separately using its official documentation; execution and installers are not bundled in this MCP.",
+      "compose_services": [],
+      "platform_evidence": {
+        "macos": "External dependency presence is not native acceptance; no installer is included.",
+        "windows": "External dependency presence is not native acceptance; no installer is included."
+      },
+      "tools": [
+        {
+          "label": "System speech executable",
+          "commands": [],
+          "macos_paths": [
+            "/usr/bin/say"
+          ],
+          "windows_paths": [
+            "%SystemRoot%/System32/WindowsPowerShell/v1.0/powershell.exe"
+          ]
+        }
+      ]
+    },
+    "character-avatar": {
+      "requirements": [
+        "modules/character-avatar/stream_avatar/requirements.txt"
+      ],
+      "depends_on": [],
+      "remaining": "External prerequisite: character-avatar. Set it up separately using its official documentation; execution and installers are not bundled in this MCP.",
+      "compose_services": [],
+      "platform_evidence": {
+        "macos": "External dependency presence is not native acceptance; no installer is included.",
+        "windows": "External dependency presence is not native acceptance; no installer is included."
+      },
+      "tools": []
+    },
+    "ai-agents": {
+      "requirements": [
+        "modules/ai-agents/stream_host/requirements.txt"
+      ],
+      "depends_on": [],
+      "remaining": "External prerequisite: ai-agents. Set it up separately using its official documentation; execution and installers are not bundled in this MCP.",
+      "compose_services": [],
+      "platform_evidence": {
+        "macos": "External dependency presence is not native acceptance; no installer is included.",
+        "windows": "External dependency presence is not native acceptance; no installer is included."
+      },
+      "tools": [
+        {
+          "label": "Ollama application",
+          "commands": [
+            "ollama"
+          ],
+          "macos_paths": [
+            "/Applications/Ollama.app"
+          ],
+          "windows_paths": [
+            "%LOCALAPPDATA%/Programs/Ollama/ollama.exe"
+          ]
+        }
+      ]
+    },
+    "asset-pipeline": {
+      "requirements": [
+        "modules/asset-pipeline/requirements.txt"
+      ],
+      "depends_on": [],
+      "remaining": "External prerequisite: asset-pipeline. Set it up separately using its official documentation; execution and installers are not bundled in this MCP.",
+      "compose_services": [],
+      "platform_evidence": {
+        "macos": "External dependency presence is not native acceptance; no installer is included.",
+        "windows": "External dependency presence is not native acceptance; no installer is included."
+      },
+      "tools": []
+    },
+    "model-registry": {
+      "requirements": [
+        "modules/model-registry/requirements.txt"
+      ],
+      "depends_on": [
+        "asset-pipeline"
+      ],
+      "remaining": "External prerequisite: model-registry. Set it up separately using its official documentation; execution and installers are not bundled in this MCP.",
+      "compose_services": [],
+      "platform_evidence": {
+        "macos": "External dependency presence is not native acceptance; no installer is included.",
+        "windows": "External dependency presence is not native acceptance; no installer is included."
+      },
+      "tools": []
+    },
+    "social-management": {
+      "requirements": [
+        "modules/social-management/requirements.txt"
+      ],
+      "depends_on": [],
+      "remaining": "External prerequisite: social-management. Set it up separately using its official documentation; execution and installers are not bundled in this MCP.",
+      "compose_services": [],
+      "platform_evidence": {
+        "macos": "External dependency presence is not native acceptance; no installer is included.",
+        "windows": "External dependency presence is not native acceptance; no installer is included."
+      },
+      "tools": []
+    }
+  }
+}

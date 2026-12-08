@@ -1,0 +1,32 @@
+[package]
+name = "feature-runtime"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+publish = false
+
+[dependencies]
+base64 = "0.22"
+command-error = { path = "../command-error" }
+local-settings = { path = "../local-settings" }
+recording-library = { path = "../recording-library" }
+fs2 = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio-util = { version = "0.7", features = ["rt"] }
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", features = ["json", "multipart"] }
+obws = { version = "0.15", features = ["events"] }
+url = "2"
+uuid = { version = "1", features = ["v4"] }
+dirs = "6"
+serde_yaml = "0.9"
+
+[dev-dependencies]
+wiremock = "0.6"
+
+[build-dependencies]
+serde_json = "1"
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "profiles": [
+    {
+      "id": "content-main",
+      "display_name": "Sample Creator",
+      "kind": "content"
+    },
+    {
+      "id": "stream-main",
+      "display_name": "Sample Stream",
+      "kind": "stream"
+    },
+    {
+      "id": "sample-hybrid",
+      "display_name": "Sample Hybrid",
+      "kind": "hybrid"
+    },
+    {
+      "id": "video-review",
+      "display_name": "Sample Review",
+      "kind": "content"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+[workspace]
+resolver = "2"
+members = ["crates/extend-headless", "crates/feature-runtime", "crates/local-settings", "crates/recording-library", "crates/command-error"]
+
+[profile.dev]
+debug = 0
+incremental = false
+
+[profile.test]
+debug = 0
+incremental = false

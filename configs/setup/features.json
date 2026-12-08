@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "features": [
+    {
+      "id": "workflow-discovery",
+      "name": "Workflow library",
+      "group": "creator",
+      "description": "Browse bundled workflow templates and their editable inputs.",
+      "example": "Find an image workflow before configuring ComfyUI.",
+      "dependencies": [],
+      "supported": true
+    },
+    {
+      "id": "comfy-create",
+      "name": "Local image creation",
+      "group": "creator",
+      "description": "Queue a validated bundled workflow on your existing local ComfyUI. Models and their terms must already be approved.",
+      "example": "Upscale an image already available to local ComfyUI using the bundled template.",
+      "dependencies": [
+        "comfyui"
+      ],
+      "supported": true
+    },
+    {
+      "id": "obs-read",
+      "name": "OBS inspection",
+      "group": "stream",
+      "description": "Read connection status and existing scenes. Does not start or stop a broadcast or recording.",
+      "example": "Ask which scenes are available.",
+      "dependencies": [
+        "obs"
+      ],
+      "supported": true
+    },
+    {
+      "id": "recording-discovery",
+      "name": "Recording library",
+      "group": "creator",
+      "description": "Find existing recordings attributed to a selected Content profile.",
+      "example": "Find your recordings without moving their files.",
+      "dependencies": [],
+      "supported": true
+    },
+    {
+      "id": "profile-discovery",
+      "name": "Profiles",
+      "group": "shared",
+      "description": "Browse the existing local profile catalog. No account sign-in is required.",
+      "example": "Choose the context for a local job.",
+      "dependencies": [],
+      "supported": true
+    },
+    {
+      "id": "broadcast",
+      "name": "Broadcast and publishing",
+      "group": "stream",
+      "description": "Not implemented by this standalone MCP package.",
+      "example": "Use a separate application if you need this capability.",
+      "dependencies": [],
+      "supported": false
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud services",
+      "group": "shared",
+      "description": "Not implemented by this standalone MCP package.",
+      "example": "Use a separate application if you need this capability.",
+      "dependencies": [],
+      "supported": false
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "local-network",
+      "name": "Local service connection",
+      "depends_on": [],
+      "conflicts": [],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "guidance": "Use an existing loopback service; no download.",
+      "size_bytes": null
+    },
+    {
+      "id": "comfyui",
+      "name": "ComfyUI",
+      "depends_on": [
+        "local-network"
+      ],
+      "conflicts": [],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "guidance": "Reuse your installed local ComfyUI and approved models. Start it in its own process. No automatic model installation.",
+      "size_bytes": null
+    },
+    {
+      "id": "obs",
+      "name": "OBS Studio",
+      "depends_on": [
+        "local-network"
+      ],
+      "conflicts": [],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "guidance": "Install and configure OBS separately, including its WebSocket server. No OBS installer is included.",
+      "size_bytes": null
+    }
+  ]
+}

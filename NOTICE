@@ -1,0 +1,5 @@
+ContentCreator-MCP
+
+This standalone package includes portions originally copyright (c) 2026 Open Content Creator Platform contributors and licensed under MIT. Their complete notice is retained in LICENSES/ORIGIN-MIT.txt. Standalone packaging modifications are distributed under Apache-2.0. No trademark rights are granted.
+
+Third-party dependencies retain their respective licenses; see THIRD_PARTY_NOTICES.md, dependency-licenses.json and LICENSES/third-party. Model weights, media and external application/plugin source are not distributed here. Their separate terms must be obtained from their publishers.
