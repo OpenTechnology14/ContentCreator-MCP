@@ -49,6 +49,10 @@ Build first, then use your client’s standard local-server configuration:
 
 Replace the executable path with your own built artifact. Stdout is protocol-only in `mcp` mode. There is no HTTP listener, remote authentication/OAuth, hosted endpoint, shell tool, raw-workflow executor, broadcast/publishing tool or installer in this package.
 
+## Agent workflows
+
+Ideas, bugs, decisions and proposals for this repository can follow the open-source [Agent Workflows](https://github.com/OpenTechnology14/AgentWorkflows) library: instruction packages for an agent skill, a Codex plugin and plain chat tools. The library has no server today; an MCP server for it is planned but not built, and nothing here calls it. This server keeps its local-first, stdio-only contract regardless.
+
 ## Boundaries and release status
 
 See [the contract](docs/CONTRACT.md), [release checklist](docs/RELEASE_READINESS.md), and [third-party notices](THIRD_PARTY_NOTICES.md). Experimental source may be public after source-disclosure review; Rust build/test and protocol evidence remain separate acceptance gates before main/package/binary release. This source candidate is not a production acceptance claim. Local fixture evidence, actual external-service acceptance and release verification are distinct. Report suspected security issues privately to the repository maintainers rather than posting credentials or private media.
